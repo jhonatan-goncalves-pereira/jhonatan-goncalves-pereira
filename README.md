@@ -130,3 +130,23 @@ node scripts/build-stats.mjs --mock  # card de números com dados de exemplo →
 ```
 
 </details>
+
+## Operações digitais
+
+> Duas operações independentes, com canais e públicos próprios — sem mistura entre elas.
+
+### 📚 Português em Questões
+
+Produto de estudo para concursos: questões de português em app (PWA), planos, progresso e e-book.
+
+- **Site / app:** https://portugues-em-questoes-site.vercel.app
+- **Links oficiais:** https://portugues-em-questoes-links.vercel.app
+- **Instagram:** [@portugues.em.questoes](https://www.instagram.com/portugues.em.questoes/)
+- **Código:** [site](https://github.com/jhonatan-goncalves-pereira/portugues-em-questoes-site) · [página de links](https://github.com/jhonatan-goncalves-pereira/portugues-em-questoes-links)
+
+### ✨ Encontrando o Ouro
+
+Operação separada, com canal próprio.
+
+- **Instagram oficial:** [@encontrando_o_ouro](https://www.instagram.com/encontrando_o_ouro/)
+
